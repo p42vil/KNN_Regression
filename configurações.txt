@@ -1,0 +1,7 @@
+n_neighbors=15
+weights='distance'
+algorithm='auto'
+leaf_size=30
+p=1
+metric='minkowski'
+n_jobs=-1
